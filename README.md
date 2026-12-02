@@ -105,6 +105,7 @@ This repository brings together launch platforms, niche directories, AI tool lis
 | [**AI Scout**](https://aiscout.net) | An AI software listing site for finding and comparing new AI-powered tools. |
 | [**Futurepedia**](https://www.futurepedia.io) | A large AI tools database with category-based browsing and discovery. |
 | [**Insidr AI Tools**](https://www.insidr.ai/ai-tools) | A curated AI tools section for visibility among users actively exploring AI software. |
+| [**BotsTest**](https://botstest.com/) | A robotics and embodied AI directory with an [editorially reviewed submission route](https://botstest.com/submit/) for hardware, software, models, and research resources. |
 
 ---
 
