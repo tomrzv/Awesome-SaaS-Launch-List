@@ -88,6 +88,7 @@ This repository brings together launch platforms, niche directories, AI tool lis
 | [**Hacker News – Show HN**](https://news.ycombinator.com/show) | High-upside exposure for technical products, especially if you can tell a compelling story. |
 | [**PeerPush**](https://peerpush.net) | A community-led product discovery space centered around building in public. |
 | [**SoloLaunches**](https://www.sololaunches.com) | A launch platform made with solo founders and small independent products in mind. |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ---
 
