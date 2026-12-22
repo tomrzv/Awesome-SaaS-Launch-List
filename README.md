@@ -100,6 +100,7 @@ This repository brings together launch platforms, niche directories, AI tool lis
 | [**Altern**](https://altern.ai) | An AI-focused discovery site where users browse, compare, and find new AI tools. |
 | [**Future Tools**](https://futuretools.io) | A popular AI tools showcase that can help bring targeted traffic to AI products. |
 | [**There's An AI For That**](https://theresanaiforthat.com) | A well-known AI search and discovery platform with broad category coverage. |
+| [**Tool Index**](https://toolindex.net) | A curated directory of AI tools, SaaS and developer software with free and paid listings. |
 | [**Toolify**](https://www.toolify.ai) | An AI tool aggregation platform with high-volume listings across many categories. |
 | [**TopAI.tools**](https://topai.tools) | A searchable AI tools directory that helps users discover niche and mainstream AI products. |
 | [**AI Scout**](https://aiscout.net) | An AI software listing site for finding and comparing new AI-powered tools. |
