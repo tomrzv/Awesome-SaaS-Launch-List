@@ -55,6 +55,7 @@ This repository brings together launch platforms, niche directories, AI tool lis
 | 5 | [**DevHunt**](https://devhunt.org) | A launch destination tailored to developer tools, engineering products, and technical audiences. |
 | 6 | [**Peerlist**](https://peerlist.io) | A professional builder network where products, portfolios, and launches can reach a tech-savvy audience. |
 | 7 | [**Fazier**](https://fazier.com) | A product discovery platform that gives new launches additional exposure beyond the usual channels. |
+| — | [**RankInPublic**](https://rankinpublic.xyz) | Startup & SaaS launch leaderboard (DR 55) with free instant listing, free dofollow upgrade, keyless Agent API (`POST /api/agent/submit`), and zero-auth Remote MCP server (`/api/mcp`). |
 | 8 | [**Launching Next**](https://launchingnext.com) | A startup listing site for newly launched products looking for extra reach and discovery traffic. |
 | 9 | [**MicroLaunch**](https://microlaunch.net) | A launch platform especially useful for micro SaaS, bootstrapped products, and solo founder projects. |
 | 10 | [**SaaSHub**](https://saashub.com) | A large software discovery platform that helps products get found through categories, alternatives, and comparisons. |
