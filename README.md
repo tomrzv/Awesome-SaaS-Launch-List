@@ -118,6 +118,7 @@ This repository brings together launch platforms, niche directories, AI tool lis
 | [**Capterra**](https://capterra.com) | A major software catalog where reviews and category placement can drive qualified traffic. |
 | [**GetApp**](https://getapp.com) | A software discovery site that helps buyers evaluate products by category and feature set. |
 | [**AlternativeTo**](https://alternativeto.net) | Great for products that can position themselves as alternatives to established tools. |
+| [**Altworthy**](https://altworthy.com/submit) | Free listings for software that no tech giant owns. Buyers can compare ownership, pricing and licenses. |
 | [**Crozdesk**](https://crozdesk.com) | A SaaS comparison platform with category pages, rankings, and software profiles. |
 | [**Software Advice**](https://softwareadvice.com) | A buyer-focused software recommendation platform with strong trust value. |
 | [**SaaSGenius**](https://saasgenius.com) | A software comparison destination designed to help users shortlist tools quickly. |
